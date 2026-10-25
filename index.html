@@ -5,6 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sean | Audit & Data Analytics Portfolio</title>
 <meta name="description" content="Portfolio of Sean, accounting student applying audit and analytics techniques to financial data.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://seanchrstain.github.io/">
+<meta property="og:title" content="Sean | Audit & Data Analytics Portfolio">
+<meta property="og:description" content="Accounting student applying audit and analytics techniques to financial data, starting with Malaysian public finance.">
+<meta property="og:image" content="https://seanchrstain.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
@@ -48,7 +56,7 @@ nav ul a:hover{color:var(--ink)}
 .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:56px}
 .stats div{background:var(--surface);padding:20px}
 .stats b{display:block;font-family:Fraunces,serif;font-size:28px}
-.stats span{font-size:13px;color:var(--muted)}
+.stats span{display:block;font-size:13px;color:var(--muted);margin-bottom:4px}
 @media(max-width:600px){.stats{grid-template-columns:1fr}}
 
 /* sections */
@@ -150,9 +158,9 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
       <a class="btn" href="https://www.linkedin.com/in/seanchristain" target="_blank" rel="noopener">LinkedIn ↗</a>
     </div>
     <div class="stats">
-      <div><b>02</b><span>Portfolio projects</span></div>
-      <div><b>Python · SQL</b><span>Core analysis tools</span></div>
-      <div><b>3</b><span>Languages: BM, English, Mandarin</span></div>
+      <div><span>Portfolio Projects</span><b>02</b></div>
+      <div><span>Core Analysis Tools</span><b>Python · SQL</b></div>
+      <div><span>Core Domain</span><b>Audit Analytics</b></div>
     </div>
   </div>
 </header>
@@ -163,12 +171,12 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
     <h2>An accountant's eye for detail, applied to data.</h2>
     <div class="about-grid">
       <div>
-        <p>I'm Sean, an accounting student from Tuaran, Sabah. Accounting trained me to reconcile every figure back to its source; data analytics lets me apply that discipline at scale.</p>
+        <p>I'm Sean, an accounting student from Tuaran, Sabah, fluent in Bahasa Malaysia, English and Mandarin. Accounting trained me to reconcile every figure back to its source; data analytics lets me apply that discipline at scale.</p>
         <p>My projects work with public, verifiable data. I clean it, reconcile it against official totals, and test it using techniques auditors rely on. I frame results as areas worth a closer look, not conclusions they can't support.</p>
       </div>
       <div class="pillars">
         <div class="pillar"><div class="mono">Method</div><h3>Reconcile first</h3><p>Every dataset is checked against its source before any analysis.</p></div>
-        <div class="pillar"><div class="mono">Focus</div><h3>Audit analytics</h3><p>Tests like Benford’s Law and red flag analysis that flag what deserves review.</p></div>
+        <div class="pillar"><div class="mono">Focus</div><h3>Audit analytics</h3><p>Tests like Benford's Law that flag what deserves review.</p></div>
         <div class="pillar"><div class="mono">Mindset</div><h3>Honest findings</h3><p>Clear caveats and neutral wording over overclaiming.</p></div>
       </div>
     </div>
@@ -198,19 +206,18 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
       </article>
 
       <article class="card">
-        <div class="top"><span class="num">02</span><span class="badge">Completed · Oct 2026</span></div>
+        <div class="top"><span class="num">02</span><span class="badge wip">In progress</span></div>
         <h3>Pan Borneo Highway: Auditor-General's Report Analysis</h3>
         <dl>
-          <div><dt>Question</dt><dd>Where were the control weaknesses in the Sabah and Sarawak Pan Borneo Highway projects, and did they differ between the two states?</dd></div>
-          <div><dt>Output</dt><dd>Verified datasets from the Malay-language Auditor-General's Report (LKAN 2/2026), red-flag analysis by work package with a bias-corrected status comparison, and keyword tagging of all 19 audit opinions.</dd></div>
+          <div><dt>Question</dt><dd>What do the Sabah and Sarawak chapters of the Auditor-General's Report (LKAN 2/2026) reveal about delays and compliance across work packages?</dd></div>
+          <div><dt>Output</dt><dd>Datasets extracted from the Malay-language report and verified value by value against the source. Risk-flag and delay-cause analysis to follow.</dd></div>
         </dl>
         <div class="figs">
-          <span><b>34</b> of 35 Sabah packages flagged</span>
-          <span><b>89.5%</b> of attributed EOT days controllable</span>
-          <span><b>19</b> audit opinions tagged</span>
+          <span><b>35</b> Sabah work packages</span>
+          <span><b>11</b> Sarawak work packages</span>
         </div>
-        <div class="tags"><span>Python</span><span>pandas</span><span>pdfplumber</span><span>Regex</span><span>Text analysis</span></div>
-        <a class="link" href="https://github.com/seanchrstain/pan-borneo-highway-audit-analysis" target="_blank" rel="noopener">View project on GitHub ↗</a>
+        <div class="tags"><span>Python</span><span>pandas</span><span>pdfplumber</span><span>Jupyter</span><span>Text analysis</span></div>
+        <a class="link" href="#projects">GitHub link coming soon</a>
       </article>
 
     </div>
@@ -222,7 +229,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
     <div class="mono">03 — Capabilities</div>
     <h2>Tools I use from source to finding.</h2>
     <div class="skills">
-      <div class="skill"><h3>Data preparation</h3><p>Clean, structure and reconcile data to official totals.</p><div class="tags"><span>Python</span><span>pandas</span><span>Excel</span><span>PDF extraction</span><span>Text analysis</span></div></div>
+      <div class="skill"><h3>Data preparation</h3><p>Clean, structure and reconcile data to official totals.</p><div class="tags"><span>Python</span><span>pandas</span><span>Excel</span><span>PDF extraction</span></div></div>
       <div class="skill"><h3>Analysis</h3><p>Query, summarise and test for patterns.</p><div class="tags"><span>SQL</span><span>SQLite</span><span>Benford's Law</span><span>Trend analysis</span></div></div>
       <div class="skill"><h3>Communication</h3><p>Turn results into clear, careful write-ups.</p><div class="tags"><span>Matplotlib</span><span>Jupyter</span><span>GitHub</span><span>Reporting</span></div></div>
     </div>
@@ -234,9 +241,9 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
     <div class="mono">04 — Education & certifications</div>
     <h2>Accounting foundations, data skills on top.</h2>
     <div class="tl">
-      <div class="tl-item"><div class="mono">Present</div><div><h3>Bachelor of Accounting (Hons)</h3><p>Universiti Malaysia Sabah · CGPA 3.79 </p></div></div>
-      <div class="tl-item"><div class="mono">Completed</div><div><h3>Diploma in Accountancy</h3><p>Politeknik Kota Kinabalu · CGPA 3.95 </p></div></div>
-      <div class="tl-item"><div class="mono">Oct 2026</div><div><h3>IBM Data Analyst Professional Certificate</h3><p>Coursera · Python, SQL, data visualisation, capstone project</p></div></div>
+      <div class="tl-item"><div class="mono">Present</div><div><h3>Bachelor of Accounting (Hons)</h3><p>Universiti Malaysia Sabah · CGPA 3.79 · Dean's List every semester</p></div></div>
+      <div class="tl-item"><div class="mono">Completed</div><div><h3>Diploma in Accountancy</h3><p>Politeknik Kota Kinabalu · CGPA 3.95 · Dean's List every semester</p></div></div>
+      <div class="tl-item"><div class="mono">Oct 2026</div><div><h3>IBM Data Analyst Professional Certificate</h3><p>Coursera</p></div></div>
     </div>
   </div>
 </section>
